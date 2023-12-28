@@ -1,5 +1,3 @@
-# Beauregard Lionett
-
 Beau is an override for Abigail. Like Abigail, Beau is the daughter of Pierre and Caroline and lives in Pierre's General Store.
 
 ## Schedule
