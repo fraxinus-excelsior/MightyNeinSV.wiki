@@ -6,35 +6,50 @@ See [Abigail's Schedule](https://stardewvalleywiki.com/Abigail#Schedule)
 ## Gifts
 ### Love
 > "Awe yeah! This is awesome, (Name)!"
-- All [universal loves](https://stardewvalleywiki.com/Friendship#Universal_Loves) (unless listed in another category)
+- All [Universal Loves](https://stardewvalleywiki.com/Friendship#Universal_Loves) (unless listed in another category)
+- Beer
 - Cherry Bomb
+- Complete Breakfast
+- Muscle Remedy
+- Pale Ale
 - Pocket Bacon
 - Red Mushroom
-- Pale Ale
-- Beer
 - Wine
-- Muscle Remedy
-- Complete Breakfast
 ### Like
 > "Hey, this looks great!"
-- All [universal likes](https://stardewvalleywiki.com/Friendship#Universal_Likes) (unless listed in another category)
+- All [Universal Likes](https://stardewvalleywiki.com/Friendship#Universal_Likes) (unless listed in another category)
+- Aquamarine
 - Dragon Tooth
 - Fireworks (Red, Purple, Green)
-- Aquamarine
 ### Neutral
 > "You brought me a present? Thanks."
-- All [universal neutrals](https://stardewvalleywiki.com/Friendship#Universal_Neutrals) (unless listed in another category)
+- All [Universal Neutrals](https://stardewvalleywiki.com/Friendship#Universal_Neutrals) (unless listed in another category)
+- All Fruit (unless listed in another category)
+- All Milk (unless listed in another category)
+- Chanterelle
+- Common Mushroom
+- Daffodil
+- Dandelion
+- Ginger
+- Hazelnut
+- Holly
+- Leek
+- Magma Cap
+- Morel
+- Purple Mushroom
+- Snow Yam
+- Winter Root
 ### Dislike
 > "Um... What am I supposed to do with this?"
-- All [universal dislikes](https://stardewvalleywiki.com/Friendship#Universal_Dislikes) (unless listed in another category)
-- All eggs (unless listed in another category)
-- All vegetables (unless listed in another category)
-- Wild Horseradish
+- All [Universal Dislikes](https://stardewvalleywiki.com/Friendship#Universal_Dislikes) (unless listed in another category)
+- All Eggs (unless listed in another category)
+- All Vegetables (unless listed in another category)
 - Sugar
 - Wheat Flour
+- Wild Horseradish
 ### Hate
 > "Why would I want this?"
-- All [universal hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
+- All [Universal Hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
 - Clay
 
 ## Movies & Concessions
