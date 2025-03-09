@@ -55,6 +55,7 @@ See [Elliott's schedule](https://stardewvalleywiki.com/Elliott#Schedule)
 - All [Universal Hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
 - All Eggs (unless listed in another category)
 - All Fish (unless listed in another category)
+- All Milk (unless listed in another category)
 - Fried Egg
 - Duck Mayonnaise
 - Escargot
