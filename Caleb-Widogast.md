@@ -6,7 +6,7 @@ See [Shane's Schedule](https://stardewvalleywiki.com/Shane#Schedule)
 ## Gifts
 ### Love
 > "Oh wow, (Name). How'd you know this is my favorite?"
-- All [universal loves](https://stardewvalleywiki.com/Friendship#Universal_Loves) (unless listed in another category)
+- All [Universal Loves](https://stardewvalleywiki.com/Friendship#Universal_Loves) (unless listed in another category)
 - Beer
 - Bread
 - Clay
@@ -18,7 +18,7 @@ See [Shane's Schedule](https://stardewvalleywiki.com/Shane#Schedule)
 - Pepper Poppers
 ### Like
 > "This is great. Thanks!"
-- All [universal likes](https://stardewvalleywiki.com/Friendship#Universal_Likes) (unless listed in another category)
+- All [Universal Likes](https://stardewvalleywiki.com/Friendship#Universal_Likes) (unless listed in another category)
 - All Eggs (unless listed in another category)
 - All Fruits (unless listed in another category)
 - Bat Wing
@@ -30,10 +30,10 @@ See [Shane's Schedule](https://stardewvalleywiki.com/Shane#Schedule)
 - Wine
 ### Neutral
 > "Oh, you got me something? Thanks!"
-- All [universal neutrals](https://stardewvalleywiki.com/Friendship#Universal_Neutrals) (unless listed in another category)
+- All [Universal Neutrals](https://stardewvalleywiki.com/Friendship#Universal_Neutrals) (unless listed in another category)
 ### Dislike
 > "I don't really like this."
-- All [universal dislikes](https://stardewvalleywiki.com/Friendship#Universal_Dislikes) (unless listed in another category)
+- All [Universal Dislikes](https://stardewvalleywiki.com/Friendship#Universal_Dislikes) (unless listed in another category)
 - Chanterelle
 - Common Mushroom
 - Daffodil
@@ -50,7 +50,7 @@ See [Shane's Schedule](https://stardewvalleywiki.com/Shane#Schedule)
 - Winter Root
 ### Hate
 > "Why are you giving me your garbage?"
-- All [universal hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
+- All [Universal Hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
 - Rare Disc
 
 ## Movies & Concessions
