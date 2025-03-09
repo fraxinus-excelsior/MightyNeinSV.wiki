@@ -5,59 +5,64 @@ See [Elliott's schedule](https://stardewvalleywiki.com/Elliott#Schedule)
 ## Gifts
 ### Love
 > "(Name), this is a beautiful gift. Thank you very much."
-- All [universal loves](https://stardewvalleywiki.com/Friendship#Universal_Loves) (unless listed in another category)
-- Green Tea
-- Spice Berry Tea
-- Clay
-- Red Mushroom
-- Common Mushroom
-- Morel
-- Chanterelle
-- Fried Mushroom
-- Tea Set
-- Purple Mushroom
-- Tea Leaves
-- Fiddlehead Risotto
+- All [Universal Loves](https://stardewvalleywiki.com/Friendship#Universal_Loves) (unless listed in another category)
 - Bone Flute
+- Chanterelle
+- Clay
+- Common Mushroom
+- Fiddlehead Risotto
+- Fried Mushroom
+- Green Tea
+- Morel
+- Purple Mushroom
+- Red Mushroom
+- Spice Berry Tea
+- Tea Leaves
+- Tea Set
 ### Like
 > "This is for me? Thank you!"
-- All [universal likes](https://stardewvalleywiki.com/Friendship#Universal_Likes) (unless listed in another category)
-- All vegetables (unless listed in another category)
-- All foraging (unless listed in another category)
-- All gems (unless listed in another category)
-- All minerals (unless listed in another category)
-- All fruits (unless listed in another category)
-- All fertilizer (unless listed in another category)
+- All [Universal Likes](https://stardewvalleywiki.com/Friendship#Universal_Likes) (unless listed in another category)
+- All Fruit (unless listed in another category)
+- All Fertilizer (unless listed in another category)
 - Cave Carrot
-- Sunflower Seeds
+- Daffodil
+- Dandelion
 - Fiddlehead Fern
-- Tea Sapling
 - Flute Block
-- Taro Root
+- Ginger
+- Hazelnut
+- Holly
 - Horse Flute
+- Leek
+- Magma Cap
 - Snow Yam
-- Potato
+- Spring Onion
+- Sunflower Seeds
+- Taro Root
+- Tea Sapling
+- Wild Horseradish
+- Winter Root
 ### Neutral
 > “Oh, a present! Thank you!”
-- All [universal neutrals](https://stardewvalleywiki.com/Friendship#Universal_Neutrals) (unless listed in another category)
-- All metals (unless listed in another category)
+- All [Universal Neutrals](https://stardewvalleywiki.com/Friendship#Universal_Neutrals) (unless listed in another category)
+- All Metals (unless listed in another category)
 ### Dislike
 > "Hmm... I'm not sure I like his."
-- All [universal dislikes](https://stardewvalleywiki.com/Friendship#Universal_Dislikes) (unless listed in another category)
+- All [Universal Dislikes](https://stardewvalleywiki.com/Friendship#Universal_Dislikes) (unless listed in another category)
 - Pizza
 ### Hate
 > “Hmm... I'm not a huge fan of this.”
-- All [universal hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
-- All fish (unless listed in another category)
-- All eggs (unless listed in another category)
+- All [Universal Hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
+- All Eggs (unless listed in another category)
+- All Fish (unless listed in another category)
 - Fried Egg
-- Mayonnaise
 - Duck Mayonnaise
-- Void Mayonnaise
-- Rabbit's Foot
-- Eggplant
-- Lobster Bisque
-- Fish Stew
 - Escargot
+- Fish Stew
+- Lobster Bisque
+- Mayonnaise
+- Rabbit's Foot
+- Sap
+- Void Mayonnaise
 ## Movies & Concessions
 See [Elliott's Movies & Concessions](https://stardewvalleywiki.com/Elliott#Movies_&_Concessions)
