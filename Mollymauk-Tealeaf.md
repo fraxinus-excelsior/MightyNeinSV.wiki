@@ -18,7 +18,7 @@ See [Sebastian's Schedule](https://stardewvalleywiki.com/Sebastian#Schedule)
 - Void Egg
 - Wine
 ### Like
-> “Oh, really? I wasn't expecting this. It looks great, though. Thank you.”
+> "Thanks, I like this."
 - All [Universal Likes](https://stardewvalleywiki.com/Friendship#Universal_Likes) (unless listed in another category)
 - All Rings (unless listed in another category)
 - Caviar
@@ -27,7 +27,7 @@ See [Sebastian's Schedule](https://stardewvalleywiki.com/Sebastian#Schedule)
 - Fireworks (Red, Purple, Green)
 - Flounder
 ### Neutral
-> “Oh, really? I wasn't expecting this. It looks great, though. Thank you.”
+> "...thanks."
 - All [Universal Neutrals](https://stardewvalleywiki.com/Friendship#Universal_Neutrals) (unless listed in another category)
 - All Eggs (unless listed in another category)
 - All Fruit (unless listed in another category)
@@ -47,11 +47,11 @@ See [Sebastian's Schedule](https://stardewvalleywiki.com/Sebastian#Schedule)
 - Wild Horseradish
 - Winter Root
 ### Dislike
-> “Uhh... well, I appreciate the thought.”
+> “...?”
 - All [Universal Dislikes](https://stardewvalleywiki.com/Friendship#Universal_Dislikes) (unless listed in another category)
 - Lumber
 ### Hate
-> “Uhh... well, I appreciate the thought.”
+> “...I hate this.”
 - All [Universal Hates](https://stardewvalleywiki.com/Friendship#Universal_Hates) (unless listed in another category)
 - All Fish (unless listed in another category)
 - All Building Materials (unless listed in another category)
